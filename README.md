@@ -15,7 +15,7 @@ Aplikasi web sederhana untuk mengelola koleksi buku yang dipisahkan ke dalam rak
 ## Struktur Proyek
 
 ```text
-5 - Bookshelf App/
+bookshelf-app/
 ├── index.html   # Struktur halaman, form input, form pencarian, dan rak buku
 ├── styles.css   # Styling, tema warna (CSS variables), dan layout responsif
 ├── script.js    # Logika aplikasi, manipulasi DOM, event handling, dan localStorage
